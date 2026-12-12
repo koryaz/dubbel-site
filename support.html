@@ -2,27 +2,39 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Dubbel Support</title>
 <meta name="description" content="How Dubbel works, common questions, and how to reach us.">
+<meta name="theme-color" content="#0B0B0D">
+<link rel="canonical" href="https://dubbel.app/support">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<main>
-<header>
-  <a class="brand" href="/">Dubbel</a>
-  <nav><a href="/support" aria-current="page">Support</a><a href="/privacy">Privacy</a></nav>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="icon.svg" alt="" width="30" height="30">Dubbel</a>
+    <nav aria-label="Site">
+      <a href="support.html" aria-current="page">Support</a>
+      <a href="privacy.html">Privacy</a>
+    </nav>
+  </div>
 </header>
 
+<main id="main" class="doc">
 <h1>Support</h1>
 <p class="lede">Write to <a href="mailto:support@dubbel.app">support@dubbel.app</a>. A person reads it, usually within a day.</p>
 
 <h2>How Dubbel works</h2>
 <ul>
   <li>Before going out, write a short note to your later self, pick the apps to lock and choose how long.</li>
-  <li>When you open one of those apps during the lock, Dubbel's screen appears with your note. You can always get through, after a short delay; Dubbel delays and persuades, it does not imprison.</li>
+  <li>When you open one of those apps during the lock, Dubbel's screen appears with your note. You can write what you wanted to send as a draft instead, or hold for 10 to 60 seconds (you choose how long) and the app opens for a few minutes, then locks again. Dubbel delays and persuades, it does not imprison.</li>
   <li>Optionally count your drinks. You can set a number of drinks at which the lock starts by itself.</li>
-  <li>In the morning, the Night recap shows the night: locks, attempts, drinks. Anything you typed but didn't send is waiting under Drafts.</li>
+  <li>In the morning, the Night recap shows the night: locks, attempts, drinks. Anything you typed but didn't send is waiting under Drunk Drafts.</li>
 </ul>
 
 <h2>Common questions</h2>
@@ -33,29 +45,38 @@ That is the only way an iPhone app can restrict other apps. You grant it to your
 <p><strong>I see a grey Apple screen instead of Dubbel's note.</strong><br>
 Open Dubbel once so it can refresh the lock; if it persists, end the lock and start it again. If it still happens, use Settings › About › Report a problem and tell us roughly when it happened.</p>
 
-<p><strong>I locked a website and the app of the same service got blocked too.</strong><br>
-That is how iOS treats websites: locking instagram.com also restricts the Instagram app. When you pass through Dubbel's screen for an app, the night's websites are released together with it.</p>
+<p><strong>I locked a website and the app of the same service got locked too.</strong><br>
+That is how iOS treats websites: locking instagram.com also restricts the Instagram app. When you pass through Dubbel's screen for an app, the night's websites are released with it for the same few minutes.</p>
 
 <p><strong>Can I end a lock early?</strong><br>
-Yes. Open the locked app and go through Dubbel's screen, or end everything from Settings. Deleting Dubbel also removes every lock. We don't try to prevent that; the point is the pause, not the prison.</p>
+Yes. In Dubbel, open Settings › Ending the lock › End the lock. In the first 10 minutes it ends right away. After that you leave a short note or a short video first, then hold for 60 seconds. Going through Dubbel's screen is different: it opens one app for a few minutes and the lock stays. Deleting Dubbel also removes every lock. We don't try to prevent that; the point is the pause, not the prison.</p>
+
+<p><strong>The lock time is over, but my apps still look locked.</strong><br>
+If your iPhone was off or restarting when the lock ended, the apps can stay locked until Dubbel runs again. Open Dubbel once and the lock lifts.</p>
+
+<p><strong>Dubbel is still on my Lock Screen after the lock ended.</strong><br>
+When a lock ends on its own, Dubbel's bar can stay on the Lock Screen, showing "Lock ended at" and the time, until you open Dubbel. Open the app once and it goes away.</p>
 
 <p><strong>Where is my data?</strong><br>
-On your phone, nowhere else. There is no account to log into and no backup on our side. "Delete all data" in Settings removes everything.</p>
+On your phone, nowhere else. There is no account to log into and no backup on our side. "Delete all data" in Settings › Data removes everything.</p>
 
 <p><strong>Subscriptions, refunds, cancellation.</strong><br>
-Purchases go through Apple. Manage or cancel in iOS Settings › your name › Subscriptions. Refunds are requested from Apple at <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p>
-
-<p><strong>TestFlight.</strong><br>
-If you are testing a beta build, the TestFlight app has a "Send Beta Feedback" button that attaches a screenshot and device details. Email works too.</p>
+Purchases go through Apple. Manage or cancel a subscription in iOS Settings › your name › Subscriptions. Refunds are requested from Apple at <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p>
 
 <h2 id="report">Reporting a problem</h2>
-<p>In Dubbel, open Settings › About › <strong>Report a problem</strong>. It starts an email to <a href="mailto:support@dubbel.app">support@dubbel.app</a> with your iPhone model and iOS version. Add what you did, what you expected and what happened.</p>
+<p>In Dubbel, open Settings › About › <strong>Report a problem</strong>. It starts an email to <a href="mailto:support@dubbel.app">support@dubbel.app</a> with four short questions (what happened, what you expected, when it was, and whether a lock was on) and your iPhone model, iOS version and Dubbel version. If no mail app opens, Dubbel copies the address so you can write from any email account.</p>
 <p>Before the email opens, Dubbel asks whether to attach the app's log. It's optional. The log has the times of your locks, unlocks and drinks, and error codes. Your notes, drafts, location and app names are never in it. You see the whole email before you send it.</p>
-
-<hr>
-<footer>
-  <p><a href="/">Dubbel</a> · <a href="/privacy">Privacy policy</a> · <a href="mailto:support@dubbel.app">support@dubbel.app</a></p>
-</footer>
 </main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p>Dubbel is made by Mariya Enns Yazgan, İstanbul.</p>
+    <ul>
+      <li><a href="mailto:support@dubbel.app">support@dubbel.app</a></li>
+      <li><a href="index.html">Dubbel</a></li>
+      <li><a href="privacy.html">Privacy</a></li>
+    </ul>
+  </div>
+</footer>
 </body>
 </html>
